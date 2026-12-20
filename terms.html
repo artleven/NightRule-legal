@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>使用条款 Terms of Use — 睡眠边界 Sleepbound</title>
+  <meta name="description" content="睡眠边界 (Sleepbound) 使用条款与最终用户许可协议 (EULA)，包含边界 Pro 自动续费订阅与买断说明。">
+  <style>
+    :root {
+      --bg: #090C15;
+      --card: #121726;
+      --border: rgba(232, 236, 244, 0.09);
+      --text: #E8ECF4;
+      --muted: #9AA6BC;
+      --accent: #8AB4F8;
+      --accent-soft: rgba(138, 180, 248, 0.12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px rgba(138, 180, 248, 0.75);
+      display: inline-block;
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 8px;
+      background: var(--card);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    .lang-switch a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 999px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .lang-switch a:hover {
+      color: var(--text);
+      background: var(--accent-soft);
+    }
+    .hero {
+      margin-bottom: 24px;
+    }
+    .eyebrow {
+      font-size: 0.82rem;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+    h1 {
+      font-size: clamp(1.6rem, 4vw, 2.05rem);
+      line-height: 1.25;
+      margin: 0 0 8px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .pill-meta {
+      display: inline-block;
+      font-size: 0.8rem;
+      color: var(--muted);
+      background: rgba(232, 236, 244, 0.05);
+      border: 1px solid var(--border);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-top: 6px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: 1.22rem;
+      margin: 0 0 16px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    h3 {
+      font-size: 1rem;
+      margin: 20px 0 8px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a.inline-link {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a.inline-link:hover {
+      text-decoration: underline;
+    }
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 32px 0;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>睡眠边界 · Sleepbound</span>
+      </a>
+      <nav class="lang-switch" aria-label="Language switch">
+        <a href="#zh">简体中文</a>
+        <a href="#en">English</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <p class="eyebrow">Terms of Use &amp; EULA</p>
+      <h1>使用条款 · Terms of Use</h1>
+      <span class="pill-meta">生效与更新日期 / Effective &amp; Updated: 2026-12-20</span>
+    </div>
+
+    <section id="zh" class="card" lang="zh-Hans">
+      <h2>使用条款与最终用户许可协议（简体中文）</h2>
+      <p>欢迎使用<strong>睡眠边界（Sleepbound）</strong>。下载或使用本应用即表示您同意遵守以下使用条款。</p>
+
+      <h3>1. 服务范围与用户控制权</h3>
+      <ul>
+        <li>睡眠边界是一款专注于夜间作息自律与数字边界管理的辅助工具，通过 Apple 系统屏幕使用时间机制帮助您减少睡前干扰。</li>
+        <li>您始终保有对设备的完全控制权，可随时通过应用内的临时例外机制或系统「屏幕使用时间」设置调整或解除限制。</li>
+        <li><strong>非医疗设备声明：</strong>本应用不提供医疗建议、诊断或治疗，亦不构成任何医疗器械或临床健康服务。</li>
+      </ul>
+
+      <h3>2. 边界 Pro（Boundary Pro）购买与自动续费订阅条款</h3>
+      <p>本应用提供“边界 Pro”高级功能，包含<strong>月度自动续费订阅</strong>与<strong>一次性买断（终身版）</strong>两种选择。具体当地货币价格将在您确认购买前由 App Store 在应用内清晰展示。</p>
+      <ul>
+        <li><strong>付款方式：</strong>确认购买后，费用将直接从您的 Apple ID 账户扣除。</li>
+        <li><strong>自动续费规则：</strong>除非您在当前订阅周期结束前至少 <strong>24 小时</strong>关闭自动续费，否则月度订阅将自动续期。</li>
+        <li><strong>续费扣款时间：</strong>您的 Apple ID 账户将在当前订阅周期结束前 <strong>24 小时内</strong>被扣除下一周期的续费金额。</li>
+        <li><strong>管理与取消订阅：</strong>您可随时前往 <strong>iOS 设置 → Apple ID → 订阅</strong> 管理或取消您的订阅。</li>
+        <li><strong>退款与恢复购买：</strong>所有退款申请均由 Apple 依据 App Store 政策处理；您在更换设备或重装应用后，可通过应用内的「恢复购买」按钮在符合条件的设备上恢复已购权益。</li>
+      </ul>
+
+      <h3>3. Apple 标准许可协议与责任限制</h3>
+      <p>本应用受 Apple 标准《Licensed Application End User License Agreement》（标准 EULA）及本条款约束。在适用法律允许的最大范围内，开发者不对因使用或无法使用本应用（包括系统权限变更、网络延迟或设备兼容性问题）而产生的间接或附带损失承担责任。</p>
+
+      <h3>4. 适用法律与联系方式</h3>
+      <p>本条款受适用法律管辖并依其解释。如您对本条款、订阅或服务有任何疑问，请联系：<a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>。</p>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="en" class="card" lang="en">
+      <h2>Terms of Use &amp; End User License Agreement (English)</h2>
+      <p>By downloading or using <strong>Sleepbound (睡眠边界)</strong>, you agree to be bound by these Terms of Use.</p>
+
+      <h3>1. Scope of Service &amp; User Control</h3>
+      <ul>
+        <li>Sleepbound is a personal sleep-boundary and digital self-discipline tool designed to help reduce late-night screen distractions using Apple's Screen Time framework.</li>
+        <li>You retain full control over your device at all times and may adjust or lift restrictions via in-app temporary exceptions or your iOS Screen Time settings.</li>
+        <li><strong>Not a Medical Device:</strong> Sleepbound does not provide medical advice, diagnosis, or treatment, and is not a medical device.</li>
+      </ul>
+
+      <h3>2. Boundary Pro Purchases &amp; Auto-Renewable Subscription Terms</h3>
+      <p>Sleepbound offers <strong>Boundary Pro</strong> through both an <strong>auto-renewable Monthly Subscription</strong> and a <strong>One-Time Purchase (Lifetime)</strong> option. Exact local pricing is displayed inside the app via the App Store prior to purchase.</p>
+      <ul>
+        <li><strong>Payment:</strong> Payment is charged to your Apple ID account at confirmation of purchase.</li>
+        <li><strong>Auto-Renewal:</strong> Monthly subscriptions automatically renew unless auto-renew is turned off at least <strong>24 hours</strong> before the end of the current period.</li>
+        <li><strong>Renewal Charge:</strong> Your account will be charged for renewal within <strong>24 hours</strong> prior to the end of the current period.</li>
+        <li><strong>Managing &amp; Canceling:</strong> You can manage or cancel your subscriptions anytime in <strong>iOS Settings → Apple ID → Subscriptions</strong>.</li>
+        <li><strong>Refunds &amp; Restore Purchases:</strong> Refunds are processed exclusively by Apple in accordance with App Store policies. You can restore eligible purchases on your devices via the <em>Restore Purchases</em> option inside the app.</li>
+      </ul>
+
+      <h3>3. Standard Apple EULA &amp; Limitation of Liability</h3>
+      <p>Your use of Sleepbound is also governed by Apple's standard Licensed Application End User License Agreement (EULA). To the maximum extent permitted by applicable law, the developer shall not be liable for any indirect, incidental, or consequential damages arising from your use or inability to use the app.</p>
+
+      <h3>4. Governing Law &amp; Contact</h3>
+      <p>These Terms are governed by applicable law. For any questions regarding these Terms or Boundary Pro purchases, please contact <a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      <span>© 2026 睡眠边界 Sleepbound</span>
+      <span>
+        <a href="index.html">Support Home</a> ·
+        <a href="privacy.html">Privacy Policy</a> ·
+        <a href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>

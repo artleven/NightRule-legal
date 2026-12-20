@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>睡眠边界 Sleepbound — 支持与法律文档 / Support &amp; Legal</title>
+  <meta name="description" content="睡眠边界 (Sleepbound) 官方支持中心、隐私政策与使用条款。Support, Privacy Policy, and Terms of Use for Sleepbound.">
+  <style>
+    :root {
+      --bg: #090C15;
+      --card: #121726;
+      --card-hover: #171E31;
+      --border: rgba(232, 236, 244, 0.09);
+      --text: #E8ECF4;
+      --muted: #9AA6BC;
+      --accent: #8AB4F8;
+      --accent-soft: rgba(138, 180, 248, 0.12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px rgba(138, 180, 248, 0.75);
+      display: inline-block;
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 8px;
+      background: var(--card);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    .lang-switch a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 999px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .lang-switch a:hover {
+      color: var(--text);
+      background: var(--accent-soft);
+    }
+    .hero {
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      font-size: 0.82rem;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+    h1 {
+      font-size: clamp(1.65rem, 4vw, 2.15rem);
+      line-height: 1.25;
+      margin: 0 0 10px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin: 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin: 0 0 14px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    h3 {
+      font-size: 1rem;
+      margin: 18px 0 6px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    p:last-child {
+      margin-bottom: 0;
+    }
+    .link-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin: 22px 0;
+    }
+    .nav-card {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+    .nav-card:hover {
+      background: var(--card-hover);
+      border-color: rgba(138, 180, 248, 0.35);
+      transform: translateY(-1px);
+    }
+    .nav-card-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+    .nav-card-title span.arrow {
+      color: var(--accent);
+      font-size: 1.05rem;
+    }
+    .nav-card-desc {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin: 0;
+    }
+    a.inline-link {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a.inline-link:hover {
+      text-decoration: underline;
+    }
+    .pill-meta {
+      display: inline-block;
+      font-size: 0.8rem;
+      color: var(--muted);
+      background: rgba(232, 236, 244, 0.05);
+      border: 1px solid var(--border);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-top: 12px;
+    }
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 36px 0;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>睡眠边界 · Sleepbound</span>
+      </a>
+      <nav class="lang-switch" aria-label="Language switch">
+        <a href="#zh">简体中文</a>
+        <a href="#en">English</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <p class="eyebrow">Support &amp; Legal Center</p>
+      <h1>睡眠边界 (Sleepbound)</h1>
+      <p class="subtitle">官方技术支持、隐私政策与使用条款 · Official Support, Privacy Policy &amp; Terms of Use</p>
+      <span class="pill-meta">更新日期 / Updated: 2026-12-20</span>
+    </div>
+
+    <div class="link-grid">
+      <a class="nav-card" href="privacy.html">
+        <div class="nav-card-title">
+          <span>隐私政策 · Privacy Policy</span>
+          <span class="arrow">→</span>
+        </div>
+        <p class="nav-card-desc">了解本地优先架构、Apple 屏幕使用时间隐私保护及可选联系人邮箱说明。</p>
+      </a>
+      <a class="nav-card" href="terms.html">
+        <div class="nav-card-title">
+          <span>使用条款 · Terms of Use (EULA)</span>
+          <span class="arrow">→</span>
+        </div>
+        <p class="nav-card-desc">查看服务范围、边界 Pro 订阅与买断条款、取消订阅及退款说明。</p>
+      </a>
+    </div>
+
+    <section id="zh" class="card" lang="zh-Hans">
+      <h2>技术支持与联系我们（简体中文）</h2>
+      <p>感谢使用<strong>睡眠边界 (Sleepbound)</strong>。我们致力于通过温和而坚定的睡眠边界，帮助你守护夜间休息时间。</p>
+
+      <h3>开发者联系邮箱</h3>
+      <p>如果你在使用过程中遇到任何问题、需要恢复购买协助，或有隐私及数据删除请求，欢迎发送邮件至：<a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>。</p>
+
+      <h3>常见问题快速指引</h3>
+      <p><strong>1. 屏幕使用时间权限授权：</strong>睡眠边界使用 Apple 官方 FamilyControls 框架进行本地应用限制。若未生效，请在「iOS 设置 → 屏幕使用时间」中确认已开启系统屏幕使用时间并允许睡眠边界访问。</p>
+      <p><strong>2. 恢复购买（边界 Pro）：</strong>更换设备或重装应用后，可在应用内「边界 Pro」页面点击「恢复购买」，通过同一 Apple ID 恢复已购的月度订阅或终身买断权益。</p>
+      <p><strong>3. 管理或取消订阅：</strong>月度订阅由 Apple App Store 托管，你可随时前往「iOS 设置 → Apple ID → 订阅」管理或取消自动续费。</p>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="en" class="card" lang="en">
+      <h2>Support &amp; Contact (English)</h2>
+      <p>Thank you for using <strong>Sleepbound (睡眠边界)</strong>. Sleepbound is designed to help you protect your evening rest with calm, intentional digital boundaries.</p>
+
+      <h3>Developer Support Email</h3>
+      <p>For technical support, purchase restoration assistance, or privacy/data deletion inquiries, please contact us at: <a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>.</p>
+
+      <h3>Quick Support Guide</h3>
+      <p><strong>1. Screen Time Permissions:</strong> Sleepbound relies on Apple's official FamilyControls framework to shield selected apps locally. If shields do not engage, verify that Screen Time is enabled and authorized for Sleepbound under <em>iOS Settings → Screen Time</em>.</p>
+      <p><strong>2. Restoring Purchases (Boundary Pro):</strong> If you reinstall the app or switch devices, open the Boundary Pro screen inside the app and tap <em>Restore Purchases</em> using the same Apple ID.</p>
+      <p><strong>3. Managing or Canceling Subscriptions:</strong> Auto-renewable monthly subscriptions are managed directly by Apple. You can review or cancel anytime in <em>iOS Settings → Apple ID → Subscriptions</em>.</p>
+    </section>
+
+    <footer>
+      <span>© 2026 睡眠边界 Sleepbound</span>
+      <span>
+        <a href="privacy.html">Privacy Policy</a> ·
+        <a href="terms.html">Terms of Use</a> ·
+        <a href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
