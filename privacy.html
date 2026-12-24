@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>隐私政策 Privacy Policy — 睡眠边界 Sleepbound</title>
-  <meta name="description" content="睡眠边界 (Sleepbound) 隐私政策：本地优先架构、Apple 屏幕使用时间数据保护、StoreKit 购买与可选信任联系人邮箱说明。">
+  <title>Privacy Policy · 隐私政策 — NightRule (睡眠边界)</title>
+  <meta name="description" content="Privacy Policy for NightRule (睡眠边界): local-first architecture, Apple Screen Time data protection, StoreKit purchases, and optional Accountability Contact email.">
+  <link rel="icon" type="image/png" href="logo.png">
   <style>
     :root {
       --bg: #090C15;
@@ -50,13 +51,27 @@
       font-weight: 600;
       font-size: 1.05rem;
     }
-    .brand-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 12px rgba(138, 180, 248, 0.75);
-      display: inline-block;
+    .brand-logo {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      object-fit: cover;
+      display: block;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+    }
+    .hero-title {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 0 0 10px;
+    }
+    .hero-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      object-fit: cover;
+      flex-shrink: 0;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
     }
     .lang-switch {
       display: inline-flex;
@@ -176,24 +191,58 @@
   <div class="container">
     <header class="topbar">
       <a class="brand" href="index.html">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span>睡眠边界 · Sleepbound</span>
+        <img class="brand-logo" src="logo.png" alt="NightRule logo" width="28" height="28">
+        <span>NightRule · 睡眠边界</span>
       </a>
       <nav class="lang-switch" aria-label="Language switch">
-        <a href="#zh">简体中文</a>
         <a href="#en">English</a>
+        <a href="#zh">简体中文</a>
       </nav>
     </header>
 
     <div class="hero">
       <p class="eyebrow">Privacy Policy</p>
-      <h1>隐私政策 · Privacy Policy</h1>
-      <span class="pill-meta">生效与更新日期 / Effective &amp; Updated: 2026-12-20</span>
+      <h1 class="hero-title">
+        <img class="hero-logo" src="logo.png" alt="" aria-hidden="true" width="44" height="44">
+        <span>Privacy Policy · 隐私政策</span>
+      </h1>
+      <span class="pill-meta">Effective &amp; Updated / 生效与更新日期: 2026-12-24</span>
     </div>
+
+    <section id="en" class="card" lang="en">
+      <h2>Privacy Policy (English)</h2>
+      <p>NightRule ("the App", "we", or "us") respects your privacy and is built around data minimization. This Privacy Policy explains clearly how information is handled when you use NightRule.</p>
+
+      <h3>1. Local-First Principle &amp; Screen Time Data</h3>
+      <p>NightRule follows a strict <strong>local-first</strong> architecture powered by Apple's official <code>FamilyControls</code>, <code>ManagedSettings</code>, and <code>DeviceActivity</code> frameworks:</p>
+      <ul>
+        <li>Your selected apps and app categories are represented exclusively as Apple-issued <strong>opaque tokens</strong> stored locally on your device inside the App Group container.</li>
+        <li>NightRule <strong>cannot read</strong> your specific app bundle identifiers, browsing content, chat messages, or detailed usage history, and <strong>never uploads</strong> Screen Time data to any external server.</li>
+      </ul>
+
+      <h3>2. Purchases &amp; Subscriptions</h3>
+      <p>All NightRule Pro purchases (auto-renewable monthly subscriptions, auto-renewable yearly subscriptions, and one-time lifetime purchases) are processed directly by Apple via StoreKit and the App Store. NightRule never receives or stores your credit card details or Apple ID payment credentials.</p>
+
+      <h3>3. Optional Accountability Contact Email Feature (Pro)</h3>
+      <p>If you voluntarily choose to configure the optional <strong>Accountability Contact Email Notification</strong> feature included in NightRule Pro:</p>
+      <ul>
+        <li>The recipient email address you provide is used <strong>solely for app functionality</strong>—delivering your requested boundary status notifications;</li>
+        <li>It is <strong>never sold</strong>, <strong>never shared</strong> with third-party advertisers, and <strong>never used for tracking</strong> (<code>NSPrivacyTracking = false</code>);</li>
+        <li>You may disable or clear the email address at any time inside the app's Settings, or request deletion by contacting <a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>.</li>
+      </ul>
+
+      <h3>4. No Third-Party Analytics or Ad SDKs</h3>
+      <p>NightRule contains zero third-party advertising SDKs, zero third-party behavioral analytics SDKs, and performs zero cross-app tracking.</p>
+
+      <h3>5. Your Rights &amp; Contact</h3>
+      <p>If you have any questions about this Privacy Policy or wish to request deletion of any optional contact information, please email us at <a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>.</p>
+    </section>
+
+    <div class="divider"></div>
 
     <section id="zh" class="card" lang="zh-Hans">
       <h2>隐私政策（简体中文）</h2>
-      <p>睡眠边界（Sleepbound，以下简称“本应用”）高度重视您的个人隐私。本隐私政策旨在清晰、透明地说明本应用如何处理您的数据。</p>
+      <p>睡眠边界（NightRule，以下简称“本应用”）高度重视您的个人隐私。本隐私政策旨在清晰、透明地说明本应用如何处理您的数据。</p>
 
       <h3>1. 本地优先原则与屏幕使用时间数据</h3>
       <p>本应用采用<strong>本地优先（Local-First）</strong>架构设计，使用 Apple 官方提供的 <code>FamilyControls</code>、<code>ManagedSettings</code> 与 <code>DeviceActivity</code> 框架实现夜间应用边界保护：</p>
@@ -203,12 +252,12 @@
       </ul>
 
       <h3>2. 应用内购买与订阅</h3>
-      <p>边界 Pro（Boundary Pro）的月度自动续费订阅及终身买断购买均通过 Apple 官方 StoreKit 与 App Store 结算处理。本应用不会收集、接收或存储您的银行卡号、账单地址或 Apple ID 支付凭据。</p>
+      <p>边界 Pro（NightRule Pro）的月度自动续费订阅、年度自动续费订阅及终身买断购买均通过 Apple 官方 StoreKit 与 App Store 结算处理。本应用不会收集、接收或存储您的银行卡号、账单地址或 Apple ID 支付凭据。</p>
 
-      <h3>3. 可选的信任联系人邮箱功能（Pro）</h3>
-      <p>如果您自愿启用“边界 Pro”中的可选<strong>信任联系人邮箱通知</strong>功能，您主动填写的接收人邮箱地址：</p>
+      <h3>3. 可选的监督联系人邮箱功能（Pro）</h3>
+      <p>如果您自愿启用“边界 Pro”中的可选<strong>监督联系人邮箱通知</strong>功能，您主动填写的接收人邮箱地址：</p>
       <ul>
-        <li><strong>仅用于核心功能目的：</strong>向您指定的信任联系人发送边界状态通知；</li>
+        <li><strong>仅用于核心功能目的：</strong>向您指定的监督联系人发送边界状态通知；</li>
         <li><strong>绝不用于广告或追踪：</strong>绝不出售、绝不与第三方广告商共享，且绝不用于跨应用追踪（<code>NSPrivacyTracking = false</code>）；</li>
         <li><strong>随时可控与删除：</strong>您可随时在应用“设置”中关闭或清除该邮箱地址，也可发送邮件至 <a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a> 请求删除相关记录。</li>
       </ul>
@@ -220,39 +269,8 @@
       <p>如您对本隐私政策有任何疑问，或希望行使数据查询、更正或删除权利，请随时通过电子邮件联系开发者：<a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>。</p>
     </section>
 
-    <div class="divider"></div>
-
-    <section id="en" class="card" lang="en">
-      <h2>Privacy Policy (English)</h2>
-      <p>Sleepbound ("the App", "we", or "us") respects your privacy and is built around data minimization. This Privacy Policy explains clearly how information is handled when you use Sleepbound.</p>
-
-      <h3>1. Local-First Principle &amp; Screen Time Data</h3>
-      <p>Sleepbound follows a strict <strong>local-first</strong> architecture powered by Apple's official <code>FamilyControls</code>, <code>ManagedSettings</code>, and <code>DeviceActivity</code> frameworks:</p>
-      <ul>
-        <li>Your selected apps and app categories are represented exclusively as Apple-issued <strong>opaque tokens</strong> stored locally on your device inside the App Group container.</li>
-        <li>Sleepbound <strong>cannot read</strong> your specific app bundle identifiers, browsing content, chat messages, or detailed usage history, and <strong>never uploads</strong> Screen Time data to any external server.</li>
-      </ul>
-
-      <h3>2. Purchases &amp; Subscriptions</h3>
-      <p>All Boundary Pro purchases (auto-renewable monthly subscriptions and one-time lifetime purchases) are processed directly by Apple via StoreKit and the App Store. Sleepbound never receives or stores your credit card details or Apple ID payment credentials.</p>
-
-      <h3>3. Optional Trusted Contact Email Feature (Pro)</h3>
-      <p>If you voluntarily choose to configure the optional <strong>Trusted Contact Email Notification</strong> feature included in Boundary Pro:</p>
-      <ul>
-        <li>The recipient email address you provide is used <strong>solely for app functionality</strong>—delivering your requested boundary status notifications;</li>
-        <li>It is <strong>never sold</strong>, <strong>never shared</strong> with third-party advertisers, and <strong>never used for tracking</strong> (<code>NSPrivacyTracking = false</code>);</li>
-        <li>You may disable or clear the email address at any time inside the app's Settings, or request deletion by contacting <a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>.</li>
-      </ul>
-
-      <h3>4. No Third-Party Analytics or Ad SDKs</h3>
-      <p>Sleepbound contains zero third-party advertising SDKs, zero third-party behavioral analytics SDKs, and performs zero cross-app tracking.</p>
-
-      <h3>5. Your Rights &amp; Contact</h3>
-      <p>If you have any questions about this Privacy Policy or wish to request deletion of any optional contact information, please email us at <a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>.</p>
-    </section>
-
     <footer>
-      <span>© 2026 睡眠边界 Sleepbound</span>
+      <span>© 2026 NightRule · 睡眠边界</span>
       <span>
         <a href="index.html">Support Home</a> ·
         <a href="terms.html">Terms of Use</a> ·
