@@ -206,67 +206,129 @@
         <img class="hero-logo" src="logo.png" alt="" aria-hidden="true" width="44" height="44">
         <span>Privacy Policy · 隐私政策</span>
       </h1>
-      <span class="pill-meta">Effective &amp; Updated / 生效与更新日期: 2026-12-24</span>
+      <span class="pill-meta">Effective &amp; Updated / 生效与更新日期: 2026-12-27</span>
     </div>
 
     <section id="en" class="card" lang="en">
       <h2>Privacy Policy (English)</h2>
-      <p>NightRule ("the App", "we", or "us") respects your privacy and is built around data minimization. This Privacy Policy explains clearly how information is handled when you use NightRule.</p>
+      <p>NightRule ("the App") is operated by independent developer <strong>Zhiping Qiao</strong> ("we", "us", or "the Data Controller", contact: <a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>). We build NightRule around strict data minimization. This Privacy Policy explains what information is processed, why, who processes it on our behalf, how long it is kept, and your rights.</p>
 
       <h3>1. Local-First Principle &amp; Screen Time Data</h3>
-      <p>NightRule follows a strict <strong>local-first</strong> architecture powered by Apple's official <code>FamilyControls</code>, <code>ManagedSettings</code>, and <code>DeviceActivity</code> frameworks:</p>
+      <p>NightRule follows a <strong>local-first</strong> architecture powered by Apple's official <code>FamilyControls</code>, <code>ManagedSettings</code>, and <code>DeviceActivity</code> frameworks:</p>
       <ul>
-        <li>Your selected apps and app categories are represented exclusively as Apple-issued <strong>opaque tokens</strong> stored locally on your device inside the App Group container.</li>
-        <li>NightRule <strong>cannot read</strong> your specific app bundle identifiers, browsing content, chat messages, or detailed usage history, and <strong>never uploads</strong> Screen Time data to any external server.</li>
+        <li>Your sleep schedules, personal plans, lock state, and selected apps/categories are stored locally on your device inside the App Group container (<code>group.com.zhiping.nightrule</code>).</li>
+        <li>Selected apps and categories are represented solely as Apple-issued <strong>opaque tokens</strong>. NightRule <strong>cannot read</strong> your app bundle identifiers, browsing content, messages, or detailed usage history, and <strong>never uploads</strong> Screen Time data to any external server.</li>
       </ul>
 
-      <h3>2. Purchases &amp; Subscriptions</h3>
-      <p>All NightRule Pro purchases (auto-renewable monthly subscriptions, auto-renewable yearly subscriptions, and one-time lifetime purchases) are processed directly by Apple via StoreKit and the App Store. NightRule never receives or stores your credit card details or Apple ID payment credentials.</p>
+      <h3>2. Purchases &amp; Subscriptions (StoreKit 2)</h3>
+      <p>All NightRule Pro purchases (monthly subscription, yearly subscription, and one-time lifetime unlock) are processed directly by Apple via StoreKit 2 and the App Store. NightRule never receives or stores your payment card details or Apple ID credentials.</p>
+      <p>When you use the optional Pro Accountability Contact Email service, the App sends your StoreKit 2 <strong>signed transaction JWS</strong> to our server (<code>api.nightruleapp.com</code>) solely to verify that your device holds an active Pro entitlement without requiring a user account.</p>
 
       <h3>3. Optional Accountability Contact Email Feature (Pro)</h3>
-      <p>If you voluntarily choose to configure the optional <strong>Accountability Contact Email Notification</strong> feature included in NightRule Pro:</p>
+      <p>If you voluntarily configure an <strong>Accountability Contact</strong> in NightRule Pro, our backend (<code>api.nightruleapp.com</code>) processes only the minimum data needed to deliver requested notifications:</p>
       <ul>
-        <li>The recipient email address you provide is used <strong>solely for app functionality</strong>—delivering your requested boundary status notifications;</li>
-        <li>It is <strong>never sold</strong>, <strong>never shared</strong> with third-party advertisers, and <strong>never used for tracking</strong> (<code>NSPrivacyTracking = false</code>);</li>
-        <li>You may disable or clear the email address at any time inside the app's Settings, or request deletion by contacting <a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>.</li>
+        <li><strong>Data transmitted:</strong> the recipient email address you enter, your optional sender display name (<code>senderName</code>), an anonymous device-generated identifier (<code>userId</code> stored in your device Keychain for managing your binding), binary exception notice metadata (<code>nightId</code>, <code>eventId</code>, <code>scheduledAt</code>, and language locale—<strong>never</strong> which app was used, how many exceptions occurred, or usage duration), your StoreKit 2 signed transaction JWS, and an Apple <strong>App Attest</strong> hardware key ID / assertion used strictly for API integrity and anti-abuse.</li>
+        <li><strong>No tracking or advertising:</strong> this data is used solely for app functionality, is <strong>never sold</strong>, <strong>never shared</strong> with advertisers, and <strong>never used for cross-app tracking</strong> (<code>NSPrivacyTracking = false</code>).</li>
+        <li><strong>Notice to Non-User Recipients (GDPR Art. 14 / PIPA Art. 20):</strong> If someone entered your email address as their NightRule Accountability Contact, your email address was provided by that NightRule user. We send one confirmation invitation first and never send ongoing exception notices unless you click Confirm. You may decline immediately or click the one-click <strong>Unsubscribe</strong> link in any email at any time, which immediately deletes the active binding and adds your address to our opt-out suppression list so no further emails are sent. You may also contact <a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a> to exercise access, correction, or erasure rights.</li>
+        <li><strong>User control:</strong> you can unbind and clear your contact at any time inside Settings → Accountability Contact (even if your Pro subscription has expired or your device is offline).</li>
       </ul>
 
-      <h3>4. No Third-Party Analytics or Ad SDKs</h3>
-      <p>NightRule contains zero third-party advertising SDKs, zero third-party behavioral analytics SDKs, and performs zero cross-app tracking.</p>
+      <h3>4. Optional Anonymous In-App Feedback</h3>
+      <p>If you voluntarily submit feedback via Settings → About → Send Feedback:</p>
+      <ul>
+        <li><strong>Strictly anonymous:</strong> we receive only your chosen category, feedback message, and submission timestamp. Feedback requests <strong>do not attach</strong> your email address, account ID, <code>userId</code>, or Apple App Attest key ID (<code>X-App-Attest-Key-Id</code>).</li>
+        <li><strong>Opt-in diagnostics (OFF by default):</strong> only if you explicitly turn on <em>Include basic diagnostics</em>, the report attaches 13 technical fields: app version &amp; build (<code>appVersion</code>), iOS version (<code>iosVersion</code>), device model identifier (<code>deviceModel</code>), app language (<code>appLanguage</code>), system locale (<code>systemLocale</code>), time zone (<code>timezone</code>), Dynamic Type size (<code>dynamicType</code>), Reduce Motion setting (<code>reduceMotion</code>), Screen Time authorization status (<code>screenTimeAuth</code>), notification permission status (<code>notificationAuth</code>), Pro status (<code>isPro</code>), schedule enabled status (<code>boundaryScheduleEnabled</code>), and active theme (<code>activeTheme</code>). It never includes your email or restricted app list.</li>
+      </ul>
 
-      <h3>5. Your Rights &amp; Contact</h3>
-      <p>If you have any questions about this Privacy Policy or wish to request deletion of any optional contact information, please email us at <a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>.</p>
+      <h3>5. Sub-Processors &amp; International Transfers</h3>
+      <p>We do not integrate any third-party advertising or behavioral analytics SDKs. When optional network features are used, data is processed by the following service providers:</p>
+      <ul>
+        <li><strong>Cloudflare, Inc.</strong> (United States / global edge network): Cloudflare Workers &amp; KV hosting for <code>api.nightruleapp.com</code>, rate limiting, and short-lived session/binding storage.</li>
+        <li><strong>Resend, Inc.</strong> (United States): transactional email delivery for accountability invitations and exception notices.</li>
+        <li><strong>GitHub, Inc.</strong> (United States): private repository storage for anonymous feedback issues and GitHub Pages hosting for this static legal documentation site.</li>
+        <li><strong>Apple Inc.</strong> (United States): App Store / StoreKit 2 purchase verification and App Attest device integrity verification.</li>
+      </ul>
+
+      <h3>6. Retention &amp; Deletion</h3>
+      <ul>
+        <li><strong>Pending email invitations:</strong> verification tokens expire automatically after <strong>24 hours</strong> if unconfirmed.</li>
+        <li><strong>Active accountability bindings:</strong> retained until you unbind in the App or the recipient unsubscribes, upon which the active binding is deleted immediately. Unsubscribe suppression entries are kept only as needed to honor the recipient's opt-out request.</li>
+        <li><strong>Anti-abuse &amp; session records:</strong> short-lived API session tokens, rate-limit counters, and replay-protection keys expire automatically via TTL (1 hour to 14 days).</li>
+        <li><strong>Anonymous feedback:</strong> retained in our private issue tracker until resolved or deleted upon request.</li>
+      </ul>
+
+      <h3>7. Regional Privacy Rights (GDPR, Korea PIPA, Japan APPI, CalOPPA / CCPA)</h3>
+      <ul>
+        <li><strong>EEA / UK (GDPR):</strong> Legal bases are your consent and contract performance (Art. 6(1)(a)–(b)) for requested features, and legitimate interest (Art. 6(1)(f)) for API anti-abuse and honoring recipient opt-outs. You have the right to access, rectify, erase, restrict, or object to processing, and to lodge a complaint with your supervisory authority.</li>
+        <li><strong>South Korea (PIPA) &amp; Japan (APPI):</strong> Cross-border processing is limited strictly to the entrusted service providers listed in Section 5 above for delivering the optional features you initiate.</li>
+        <li><strong>California (CalOPPA / CCPA):</strong> We do not sell or share personal information for cross-context behavioral advertising, and we perform zero tracking regardless of browser Do Not Track (DNT) signals. Material changes to this policy will be posted on this page with an updated effective date.</li>
+      </ul>
+
+      <h3>8. Contact the Data Controller</h3>
+      <p>Data Controller: <strong>Zhiping Qiao</strong> (NightRule)<br>
+      Email: <a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a></p>
     </section>
 
     <div class="divider"></div>
 
     <section id="zh" class="card" lang="zh-Hans">
       <h2>隐私政策（简体中文）</h2>
-      <p>睡眠边界（NightRule，以下简称“本应用”）高度重视您的个人隐私。本隐私政策旨在清晰、透明地说明本应用如何处理您的数据。</p>
+      <p>睡眠边界（NightRule，以下简称“本应用”）由独立开发者 <strong>Zhiping Qiao</strong>（以下简称“我们”或“数据控制者”，联系邮箱：<a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>）运营。本应用坚持数据最小化原则，本政策清晰说明我们如何处理、存储与保护相关数据，以及您的各项权利。</p>
 
       <h3>1. 本地优先原则与屏幕使用时间数据</h3>
-      <p>本应用采用<strong>本地优先（Local-First）</strong>架构设计，使用 Apple 官方提供的 <code>FamilyControls</code>、<code>ManagedSettings</code> 与 <code>DeviceActivity</code> 框架实现夜间应用边界保护：</p>
+      <p>本应用采用<strong>本地优先（Local-First）</strong>架构，基于 Apple 官方 <code>FamilyControls</code>、<code>ManagedSettings</code> 与 <code>DeviceActivity</code> 框架运行：</p>
       <ul>
-        <li>您在应用内选择受限制的 App 或分类时，系统仅向本应用提供 Apple 生成的<strong>不透明系统令牌（Opaque Tokens）</strong>，并仅保存在您设备本地的 App Group 容器中。</li>
-        <li>本应用<strong>无法读取</strong>您的具体应用 Bundle ID、浏览网页内容、聊天记录或详细使用时长，也<strong>绝不会</strong>将任何屏幕使用时间数据上传至任何外部服务器。</li>
+        <li>您的睡眠计划、个人方案、锁定状态及受限应用/分类均仅保存在设备本地的 App Group 容器（<code>group.com.zhiping.nightrule</code>）中。</li>
+        <li>受限应用和分类仅以 Apple 生成的<strong>不透明系统令牌（Opaque Tokens）</strong>形式保存。本应用<strong>无法读取</strong>您的具体应用 Bundle ID、浏览内容、聊天记录或详细使用时长，也<strong>绝不会</strong>将屏幕使用时间数据上传至任何外部服务器。</li>
       </ul>
 
-      <h3>2. 应用内购买与订阅</h3>
-      <p>边界 Pro（NightRule Pro）的月度自动续费订阅、年度自动续费订阅及终身买断购买均通过 Apple 官方 StoreKit 与 App Store 结算处理。本应用不会收集、接收或存储您的银行卡号、账单地址或 Apple ID 支付凭据。</p>
+      <h3>2. 应用内购买与订阅（StoreKit 2）</h3>
+      <p>边界 Pro（NightRule Pro）的月度订阅、年度订阅及终身买断均由 Apple 通过 StoreKit 2 与 App Store 直接处理。本应用绝不接收或存储您的银行卡信息或 Apple ID 支付凭据。</p>
+      <p>当您使用可选的 Pro 监督联系人邮件功能时，本应用会将 StoreKit 2 <strong>签名交易凭证（JWS）</strong>发送至我们的服务端（<code>api.nightruleapp.com</code>），仅用于在无需注册账号的情况下校验您的 Pro 权益。</p>
 
       <h3>3. 可选的监督联系人邮箱功能（Pro）</h3>
-      <p>如果您自愿启用“边界 Pro”中的可选<strong>监督联系人邮箱通知</strong>功能，您主动填写的接收人邮箱地址：</p>
+      <p>如您自愿启用“边界 Pro”的<strong>监督联系人邮件通知</strong>功能，我们的服务端（<code>api.nightruleapp.com</code>）仅处理实现该功能所需的最小数据：</p>
       <ul>
-        <li><strong>仅用于核心功能目的：</strong>向您指定的监督联系人发送边界状态通知；</li>
-        <li><strong>绝不用于广告或追踪：</strong>绝不出售、绝不与第三方广告商共享，且绝不用于跨应用追踪（<code>NSPrivacyTracking = false</code>）；</li>
-        <li><strong>随时可控与删除：</strong>您可随时在应用“设置”中关闭或清除该邮箱地址，也可发送邮件至 <a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a> 请求删除相关记录。</li>
+        <li><strong>传输的数据项：</strong>您填写的接收人邮箱、可选的发件人称呼（<code>senderName</code>）、设备本地生成并存于钥匙串（Keychain）的匿名标识（<code>userId</code>，用于绑定与解绑管理）、二元破例通知元数据（<code>nightId</code>、<code>eventId</code>、<code>scheduledAt</code> 与语言区域——<strong>绝不包含</strong>具体应用名称、破例次数或使用时长）、StoreKit 2 签名交易 JWS，以及仅用于 Pro 接口完整性校验与防滥用的 Apple <strong>App Attest</strong> 硬件密钥 ID 与断言。</li>
+        <li><strong>绝不用于广告或追踪：</strong>上述数据仅用于 App 核心功能，<strong>绝不出售</strong>、<strong>绝不与广告商共享</strong>，且<strong>绝不用于跨应用追踪</strong>（<code>NSPrivacyTracking = false</code>）。</li>
+        <li><strong>非用户收件人告知（GDPR 第 14 条 / 韩国 PIPA 第 20 条）：</strong>若他人将您的邮箱填写为睡眠边界监督联系人，您的邮箱系由该用户主动提供。我们仅先发送一封确认邀请邮件，未经您点击确认绝不会发送后续通知。您可随时在邮件中拒绝或一键点击<strong>退订（Unsubscribe）</strong>，系统将立即删除对应绑定并将您的邮箱加入退订抑制名单，不再向您发送邮件；您也可发信至 <a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a> 行使查询、更正或删除权。</li>
+        <li><strong>随时可控：</strong>您可随时在“设置 → 监督联系人”中解除绑定并清除本地记录（即便 Pro 已过期或处于离线状态，本地记录也会立即清除并在联网后自动同步解绑）。</li>
       </ul>
 
-      <h3>4. 零第三方统计或广告 SDK</h3>
-      <p>本应用未集成任何第三方广告 SDK、行为分析 SDK 或跨应用追踪工具，不进行任何形式的个性化广告画像。</p>
+      <h3>4. 可选的匿名应用内问题反馈</h3>
+      <p>如您在“设置 → 关于 → 问题反馈”中主动提交反馈：</p>
+      <ul>
+        <li><strong>严格匿名：</strong>我们仅接收您选择的反馈分类、填写的文本内容及提交时间。反馈请求<strong>不附带</strong>您的私人邮箱、账号 ID、<code>userId</code> 或 Apple App Attest 硬件密钥 ID（<code>X-App-Attest-Key-Id</code>）。</li>
+        <li><strong>诊断信息默认关闭（严格 Opt-in）：</strong>仅当您主动开启“附带基础诊断信息”开关时，才会附带以下 13 项技术字段：应用与构建版本（<code>appVersion</code>）、iOS 版本（<code>iosVersion</code>）、设备型号标识（<code>deviceModel</code>）、应用语言（<code>appLanguage</code>）、系统区域（<code>systemLocale</code>）、时区（<code>timezone</code>）、动态字体大小（<code>dynamicType</code>）、减弱动态效果设置（<code>reduceMotion</code>）、屏幕使用时间权限状态（<code>screenTimeAuth</code>）、通知权限状态（<code>notificationAuth</code>）、Pro 状态（<code>isPro</code>）、定时计划开关（<code>boundaryScheduleEnabled</code>）及当前主题（<code>activeTheme</code>）。绝不包含私人邮箱或受限应用列表。</li>
+      </ul>
 
-      <h3>5. 您的权利与联系方式</h3>
-      <p>如您对本隐私政策有任何疑问，或希望行使数据查询、更正或删除权利，请随时通过电子邮件联系开发者：<a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a>。</p>
+      <h3>5. 受托子处理者与跨境传输</h3>
+      <p>本应用未集成任何第三方广告或行为分析 SDK。仅当您主动使用上述可选网络功能时，数据会经由以下基础设施服务商处理：</p>
+      <ul>
+        <li><strong>Cloudflare, Inc.</strong>（美国 / 全球边缘网络）：Cloudflare Workers 与 KV，托管 <code>api.nightruleapp.com</code>、限流及短期会话/绑定存储。</li>
+        <li><strong>Resend, Inc.</strong>（美国）：发送监督联系人确认邀请与破例通知事务邮件。</li>
+        <li><strong>GitHub, Inc.</strong>（美国）：私有仓库存储匿名反馈 Issue，以及 GitHub Pages 托管本静态法务页面。</li>
+        <li><strong>Apple Inc.</strong>（美国）：App Store / StoreKit 2 购买校验与 App Attest 设备完整性验证。</li>
+      </ul>
+
+      <h3>6. 数据保存期限与删除</h3>
+      <ul>
+        <li><strong>待确认邀请：</strong>确认链接与令牌在未确认时于 <strong>24 小时</strong>后自动过期删除。</li>
+        <li><strong>有效监督绑定：</strong>持续保存直至您在 App 内解除绑定或收件人点击退订；解除或退订后立即删除绑定记录。退订抑制记录仅用于持续尊重收件人的拒收意愿。</li>
+        <li><strong>防滥用与短期会话记录：</strong>短期会话令牌、限流计数与防重放键通过 KV TTL 自动过期（1 小时至 14 天）。</li>
+        <li><strong>匿名反馈：</strong>保存在私有工单库中直至问题处理完成或应请求删除。</li>
+      </ul>
+
+      <h3>7. 区域隐私权利说明（GDPR、韩国 PIPA、日本 APPI、CalOPPA / CCPA）</h3>
+      <ul>
+        <li><strong>欧盟 / 英国（GDPR）：</strong>处理合法性基础包括您的同意与合同履行（第 6(1)(a)–(b) 条），以及防滥用与尊重收件人退订意愿的正当利益（第 6(1)(f) 条）。您享有访问、更正、删除、限制处理、反对处理及向监管机构投诉的权利。</li>
+        <li><strong>韩国（PIPA）与日本（APPI）：</strong>跨境委托处理严格限于第 5 节所列基础设施服务商，且仅在您主动触发对应可选功能时发生。</li>
+        <li><strong>美国加州（CalOPPA / CCPA）：</strong>我们绝不出售或共享个人信息用于跨场景行为广告，且零追踪（不受浏览器 Do Not Track 信号差异影响）。本政策如有重大变更，将在本页面公布并更新生效日期。</li>
+      </ul>
+
+      <h3>8. 数据控制者与联系方式</h3>
+      <p>数据控制者（运营主体）：<strong>Zhiping Qiao</strong>（NightRule / 睡眠边界）<br>
+      联系邮箱：<a class="inline-link" href="mailto:arrt.leven@gmail.com">arrt.leven@gmail.com</a></p>
     </section>
 
     <footer>
